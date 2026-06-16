@@ -20,4 +20,8 @@ def check_ssh_open(rules):
 
                                     check_ssh_open(security_rules)
                                     check_weak_password(security_rules)
-                                    check_rdp_exposed(security_rules)
+                                    check_rdp_exposed(security_rules)# 追踪所有修改文件
+                                    git add .
+                                    # 填写本次更新备注
+                                    git commit -m "完成安全检查脚本开发"
+                                    
